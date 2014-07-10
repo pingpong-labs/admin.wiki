@@ -19,3 +19,4 @@ You can contribute to develop this package with the fork and pull request. For e
 This package uses and requires several other components of the package, as follows:
 
 [pingpong/trusty](https://github.com/pingpong-labs/trusty), This package is used as a component to manage user roles and permissions.
+[pingpong/menus](https://github.com/pingpong-labs/menus), This package is used as a component to manage menus on admin sites.
