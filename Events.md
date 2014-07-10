@@ -1,5 +1,3 @@
-### Events 
-
 In this package there are 2 events.
 The first is `admin::routes`, this event is useful to register a single article the route, that route is also used to display the page. To call this event simply paste the following code in your `app/routes.php` file. I suggest to put this code at the bottom of the other route, to avoid conflicts with another route.
 
