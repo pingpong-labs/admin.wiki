@@ -4,13 +4,11 @@ If you've read the documentation of `pingpong/menus`, of course you find a part 
 
 In this package there are two instances the menu, which is `admin-menu` and `admin-menu-right`. The `admin-menu` is a left menu and the `admin-menu-right` is a right menu.
 
-To add a menu follow the steps below:
-
-1. Create file named `menus.php` in your app directory.
-2. Get instance of the specified menu and you can make additional menu.
-
 ```php
 // app/menus.php
+
+# Don't forget to call event admin::menus on the top.
+Event::fire('admin::menus');
 
 # Left Menu
 $leftMenu = Menu::instance('admin-menu');
