@@ -4,11 +4,12 @@ This package is one of many admin package, which is made to Laravel. In this pac
 
 ### Features
 
-1. Login Page.
-2. Quick Admin Dashboard Page.
-3. Simple Blog Feature : Articles, Categories and Static Pages.
-4. Users, Roles and Permissions.
-5. Simple Settings Page.
+- Responsive Admin Theme with AdminLTE.
+- Login Page.
+- Quick Admin Dashboard Page.
+- Simple Blog Feature : Articles, Categories and Static Pages.
+- Users, Roles and Permissions.
+- Simple Settings Page.
 
 ### Contributions and Pull Request
 
