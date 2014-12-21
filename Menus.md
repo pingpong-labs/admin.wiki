@@ -7,9 +7,6 @@ In this package there are two instances the menu, which is `admin-menu` and `adm
 ```php
 // app/menus.php
 
-# Don't forget to call event admin::menus on the top.
-Event::fire('admin::menus');
-
 # Left Menu
 $leftMenu = Menu::instance('admin-menu');
 // add a menu with url to a link
