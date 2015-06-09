@@ -1,7 +1,5 @@
 # Views
 
-### Views
-
 You can create your own view in your `app/views` folder and make sure all of views to extends `admin::layouts.master` view or you can user `$layout` variable. Here's an example.
 
 ```html
