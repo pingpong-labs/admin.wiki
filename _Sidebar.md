@@ -1,13 +1,14 @@
 ### Table of Contents
 
 - Getting Started
+  - [Upgrades](https://github.com/pingpong-labs/admin/wiki/Upgrades)
   - [Installation](https://github.com/pingpong-labs/admin/wiki/Installation)
   - [Configuration](https://github.com/pingpong-labs/admin/wiki/Installation#configuration)
-- Usage
+- Learn More
   - [Menus](https://github.com/pingpong-labs/admin/wiki/Menus)
   - [Events](https://github.com/pingpong-labs/admin/wiki/Events)
   - [Views](https://github.com/pingpong-labs/admin/wiki/Views)
-  - [Translations](https://github.com/pingpong-labs/admin/wiki/translations)
+  - [Translations](https://github.com/pingpong-labs/admin/wiki/Translations)
   - [Repositories](https://github.com/pingpong-labs/admin/wiki/Repositories)
   - [Artisan Commands](https://github.com/pingpong-labs/admin/wiki/Artisan-Commands)
-  - [Helper](https://github.com/pingpong-labs/admin/wiki/Artisan-Commands)
+  - [Helpers](https://github.com/pingpong-labs/admin/wiki/Helpers)
