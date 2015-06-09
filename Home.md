@@ -7,13 +7,18 @@ This package is one of many admin package, which is made to Laravel. In this pac
 - Responsive Admin Theme with AdminLTE.
 - Login Page.
 - Quick Admin Dashboard Page.
-- Simple Blog Feature : Articles, Categories and Static Pages.
-- Users, Roles and Permissions.
-- Simple Settings Page.
+- General Blog Features:
+  - Articles
+  - Categories
+  - Pages.
+- Users Management.
+- Roles Management.
+- Permissions Management.
+- Settings Page.
 
 ### Contributions and Pull Request
 
-You can contribute to develop this package with the fork and pull request. For each contribution and pull requests please follow Laravel Coding Style.
+You can contribute to develop this package with the fork and pull request. For each contribution and pull requests please follow `PSR-2` Coding Style.
 
 ### Components
 
