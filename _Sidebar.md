@@ -12,3 +12,4 @@
   - [Repositories](https://github.com/pingpong-labs/admin/wiki/Repositories)
   - [Artisan Commands](https://github.com/pingpong-labs/admin/wiki/Artisan-Commands)
   - [Helpers](https://github.com/pingpong-labs/admin/wiki/Helpers)
+  - [Changing Prefix URL](https://github.com/pingpong-labs/admin/wiki/Change-Prefix-URL)
