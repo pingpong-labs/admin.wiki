@@ -1,6 +1,6 @@
 # Introduction
 
-> This feature is only available on pingpong/admin `develop` version (for Laravel 5).
+> This feature is only available on pingpong/admin `~2.0` version (for Laravel 5).
 
 By default, every `repository` is handled by `interface` and registered to the `iOC` container. That's mean we can override the `binder` of some instance or `component` in `iOC` container. For more details about `iOC` container, you can read [this helpful iOC documentation in Laravel Website](http://laravel.com/docs/5.0/container#introduction).
 
