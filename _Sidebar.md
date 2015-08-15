@@ -3,6 +3,7 @@
 - Getting Started
   - [Upgrades](https://github.com/pingpong-labs/admin/wiki/Upgrades)
   - [Installation](https://github.com/pingpong-labs/admin/wiki/Installation)
+  - [Admin Role and User](https://github.com/pingpong-labs/admin/wiki/Admin-Role-and-User)
   - [Configuration](https://github.com/pingpong-labs/admin/wiki/Installation#configuration)
 - Learn More
   - [Menus](https://github.com/pingpong-labs/admin/wiki/Menus)
