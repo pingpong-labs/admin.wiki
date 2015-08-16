@@ -4,13 +4,13 @@ If you try to access your site right now, you'll be served with login form, but 
 
 To make our life easier, let's create a seeder to do all these task for use.
 
-```php artisan make:seeder RoleAndUserSeeder```
-
-Now open the file located at ```/app/database/seeds/RoleAndUserSeeder.php``` and fill it with the codes below.
-
 ```
-<?php
+php artisan make:seeder RoleAndUserSeeder
+```
 
+Now open the file located at `/app/database/seeds/RoleAndUserSeeder.php` and fill it with the codes below.
+
+```php
 use Illuminate\Database\Seeder;
 
 class RoleAndUserSeeder extends Seeder
@@ -43,12 +43,16 @@ class RoleAndUserSeeder extends Seeder
 }
 ```
 
-Then open your ```/app/database/seeds/DatabaseSeeder.php``` and add this code inside ```run()``` method.
+Then open your `app/database/seeds/DatabaseSeeder.php` and add this code inside `run()` method.
 
-```$this->call(RoleAndUserSeeder::class);```
+```php
+$this->call(RoleAndUserSeeder::class);
+```
 
 Run this command to create the role and user.
 
-```php artisan db:seed```
+```php
+php artisan db:seed
+```
 
 Now you can login to your site using the email and password declared in your seeder file.
