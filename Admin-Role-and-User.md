@@ -2,7 +2,7 @@
 
 If you try to access your site right now, you'll be served with login form, but at the moment, you don't have an account!
 
-To make our life easier, let's create a seeder to do all these task for use.
+To make our life easier, let's create a database seeder to do all these task for us.
 
 ```
 php artisan make:seeder RoleAndUserSeeder
