@@ -2,7 +2,7 @@ As explained on the Home page wiki, that for this package using the package menu
 
 If you've read the documentation of `pingpong/menus`, of course you find a part of taking the instance menu. To add additional menu, use that way.
 
-In this package there are two instances the menu, which is `admin-menu` and `admin-menu-right`. The `admin-menu` is a left menu and the `admin-menu-right` is a right menu.
+In this package there is one the menu instance, which is `admin-menu`. The `admin-menu` is a left menu.
 
 ```php
 // app/menus.php
@@ -14,18 +14,6 @@ $leftMenu->url('admin/users', 'The Title');
 // add a menu with url to a link
 $leftMenu->route('your.route', 'The Title');
 
-# Right Menu
-$rightMenu = Menu::instance('admin-menu-right');
-// add a menu with url to a link
-$rightMenu->url('admin/users', 'The Title');
-// add a menu with url to a link
-$rightMenu->route('your.route', 'The Title');
-// add dropdown
-$rightMenu->dropdown('Pages', function ($sub)
-{
-	$sub->route('admin.pages.index', 'All Pages');
-	$sub->route('admin.pages.create', 'Add New');		
-});
 ```
 
 Please see the documentation of pingpong/menus for more information.
