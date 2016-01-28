@@ -2,7 +2,7 @@
 
 ### To 2.0.7
 
-Add new `prefix` config key and set the value to `admin` in your published config file. See [this example](https://github.com/pingpong-labs/admin/blob/master/src/config/config.php#L4) for more information.
+In your published config file, add a new `prefix` config key and set the value to `admin`. See [this example](https://github.com/pingpong-labs/admin/blob/master/src/config/config.php#L4) for more information.
 
 ```php
 // File: config/admin.php
