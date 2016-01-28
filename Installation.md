@@ -1,11 +1,11 @@
 # Installation
 
-You can install this package quickly via composer command line by running this following command in your terminal.
+You can install this package quickly via composer command line by running the following command in your terminal.
 ```
 composer require pingpong/admin
 ```
 
-After the package installed, we need to the following service providers to the `providers` array in `config/app.php`.
+After the package is installed, we need to add the following service providers to the `providers` array in `config/app.php`.
 
 ```php
 // file: config/app.php
@@ -18,7 +18,7 @@ return [
 ```
 
 <a name="configuration"></a>
-Then, now we need to update the `auth.model` config value to `Pingpong\Admin\Entities\User`.
+Then we need to update the `auth.model` config value to `Pingpong\Admin\Entities\User`.
 
 ```php
 // file: config/auth.php
