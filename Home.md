@@ -1,6 +1,6 @@
 ### Introduction
 
-This package is one of many admin package, which is made to Laravel. In this package already available features the backend of a website. I made ​​this as a starter package to develop or create a web application with laravel. The thing I feel is always rewriting the same code when developing or creating web applications. I hope this package helps developers to create web applications with Laravel.
+This package is one of many admin packages for the Laravel framework. In this package are ready-made features for the backend of a website. I made ​​this as a starter package to develop a web application with Laravel: the things I feel I am always rewriting when developing or creating web applications. I hope this package helps developers to create web applications with Laravel.
 
 ### Features
 
@@ -18,11 +18,11 @@ This package is one of many admin package, which is made to Laravel. In this pac
 
 ### Contributions and Pull Request
 
-You can contribute to develop this package with the fork and pull request. For each contribution and pull requests please follow `PSR-2` Coding Style.
+You can contribute to this package with by forking and submitting a pull request. For each contribution please follow `PSR-2` Coding Style.
 
 ### Components
 
-This package uses and requires several other components of the package, as follows:
-- [pingpong/trusty](https://github.com/pingpong-labs/trusty), this package is used as a component to manage user roles and permissions.
-- [pingpong/menus](https://github.com/pingpong-labs/menus), this package is used as a component to manage menus on admin sites.
-- [intervention/image](https://github.com/intervention/image), this package is used as a component to manage file/image upload.
+This package uses several other components, as follows:
+- [pingpong/trusty](https://github.com/pingpong-labs/trusty), this package is used to manage user roles and permissions.
+- [pingpong/menus](https://github.com/pingpong-labs/menus), this package is used to manage menus on admin sites.
+- [intervention/image](https://github.com/intervention/image), this package is used to manage file/image upload.
