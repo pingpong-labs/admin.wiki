@@ -23,6 +23,6 @@ You can contribute to this package with by forking and submitting a pull request
 ### Components
 
 This package uses several other components, as follows:
-- [pingpong/trusty](https://github.com/pingpong-labs/trusty), this package is used to manage user roles and permissions.
-- [pingpong/menus](https://github.com/pingpong-labs/menus), this package is used to manage menus on admin sites.
+- [pingpong-labs/trusty](https://github.com/pingpong-labs/trusty), this package is used to manage user roles and permissions.
+- [pingpong-labs/menus](https://github.com/pingpong-labs/menus), this package is used to manage menus on admin sites.
 - [intervention/image](https://github.com/intervention/image), this package is used to manage file/image upload.
