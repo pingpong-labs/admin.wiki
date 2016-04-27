@@ -11,8 +11,8 @@ After the package is installed, we need to add the following service providers t
 // file: config/app.php
 return [
     'providers' => [
-        'Pingpong\Admin\Providers\SupportServiceProvider',
-        'Pingpong\Admin\AdminServiceProvider',
+        Pingpong\Admin\Providers\SupportServiceProvider::class,
+        Pingpong\Admin\AdminServiceProvider::class,
     ]
 ];
 ```
@@ -23,7 +23,7 @@ Then we need to update the `auth.model` config value to `Pingpong\Admin\Entities
 ```php
 // file: config/auth.php
 return [
-   'model' => 'Pingpong\Admin\Entities\User',
+   'model' => Pingpong\Admin\Entities\User::class,
 ];
 ```
 
